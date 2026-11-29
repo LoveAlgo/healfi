@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://healfi.me/sitemap.xml
